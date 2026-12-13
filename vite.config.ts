@@ -50,7 +50,7 @@ function classicScriptBuildPlugin(): Plugin {
 }
 
 export default defineConfig({
-  base: './',
+  base: '/demo2/',
   plugins: [react(), syncRootPortraitPlugin(), classicScriptBuildPlugin()],
   build: {
     rollupOptions: {
